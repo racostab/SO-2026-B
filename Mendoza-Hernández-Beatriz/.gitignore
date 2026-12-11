@@ -1,0 +1,12 @@
+*.class
+*.o
+procesos/p1_wait
+procesos/p1_sleep
+procesos/p2_system
+procesos/p3_execl
+procesos/p4_puntos
+procesos/p5_llamar_p4
+hilos/p1_hilos
+hilos/p3_limite_hilos
+hilos/p4_contador
+hilos/p5_planificador
